@@ -14,10 +14,14 @@ http://www.vbulletin.com/en/learn-more/
 
 ## Install vB on localhost with XAMPP (Apache)
 
+https://docs.nexcess.net/article/how-to-install-vbulletin-version-5-0.html
+
 ## Install vB on localhost with nginx ( OSX )
 
 # Deploy
 
 ## Deploy to hosting
+
+https://docs.nexcess.net/article/how-to-install-vbulletin-version-5-0.html
 
 ## Deploy to cloud server
