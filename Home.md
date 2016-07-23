@@ -18,6 +18,8 @@ https://docs.nexcess.net/article/how-to-install-vbulletin-version-5-0.html
 
 ## Install vB on localhost with nginx ( OSX )
 
+https://blog.frd.mn/install-nginx-php-fpm-mysql-and-phpmyadmin-on-os-x-mavericks-using-homebrew/
+
 # Deploy
 
 ## Deploy to hosting
